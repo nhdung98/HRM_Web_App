@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "fullName": "Admin User",
+    "email": "admin@workforce.com",
+    "password": "password",
+    "role": "admin",
+    "status": "active"
+  },
+  {
+    "id": "sw6j3NlYgp4",
+    "fullName": "Dung Nguyen",
+    "email": "dung.nguyen@workforce.com",
+    "password": "password123",
+    "role": "employee",
+    "status": "active"
+  },
+  {
+    "fullName": "Lady Gaga",
+    "email": "gaga@example.com",
+    "password": "123456",
+    "role": "employee",
+    "status": "active",
+    "id": "ZUN1ny1U7zA"
+  },
+  {
+    "fullName": "Taylor Swift",
+    "email": "taylor@gmail.com",
+    "password": "123456",
+    "role": "employee",
+    "status": "pending",
+    "id": "VJky6XkZWSU"
+  },
+  {
+    "fullName": "Lady Gaga",
+    "email": "taylorswift@gmail.com",
+    "password": "123456",
+    "role": "employee",
+    "status": "active",
+    "id": "GqhzDwWd8qQ"
+  },
+  {
+    "fullName": "Sabrina S",
+    "email": "sabrina@example.com",
+    "password": "123456",
+    "role": "employee",
+    "status": "active",
+    "id": "8YIggtngy9Q"
+  }
+]

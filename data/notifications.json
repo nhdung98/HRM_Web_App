@@ -1,0 +1,42 @@
+[
+  {
+    "type": "employee_onboarding",
+    "userId": "ZUN1ny1U7zA",
+    "fullName": "Lady Gaga",
+    "email": "gaga@example.com",
+    "message": "Onboarding requested for: Lady Gaga",
+    "createdAt": "2026-04-05T12:36:17.249Z",
+    "read": true,
+    "id": "uOr3kSHijFc"
+  },
+  {
+    "type": "employee_onboarding",
+    "userId": "VJky6XkZWSU",
+    "fullName": "Taylor Swift",
+    "email": "taylor@gmail.com",
+    "message": "Onboarding requested for: Taylor Swift",
+    "createdAt": "2026-04-05T14:39:46.269Z",
+    "read": false,
+    "id": "POThtfWP57I"
+  },
+  {
+    "type": "employee_onboarding",
+    "userId": "GqhzDwWd8qQ",
+    "fullName": "Lady Gaga",
+    "email": "taylorswift@gmail.com",
+    "message": "Onboarding requested for: Lady Gaga",
+    "createdAt": "2026-04-05T16:46:37.603Z",
+    "read": true,
+    "id": "2q-JD_YQdXs"
+  },
+  {
+    "type": "employee_onboarding",
+    "userId": "8YIggtngy9Q",
+    "fullName": "Sabrina S",
+    "email": "sabrina@example.com",
+    "message": "Onboarding requested for: Sabrina S",
+    "createdAt": "2026-04-05T16:52:00.139Z",
+    "read": true,
+    "id": "4GibEktmET0"
+  }
+]

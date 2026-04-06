@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Service",
+    "active": true,
+    "description": "Serving people in the restaurant"
+  },
+  {
+    "id": "2",
+    "name": "Bar",
+    "active": true,
+    "description": "Getting people drunk"
+  },
+  {
+    "id": "3",
+    "name": "Kitchen",
+    "active": true,
+    "description": "Preparing food for customers"
+  },
+  {
+    "name": "Finance",
+    "description": "Money in money out cash flow is king",
+    "active": true,
+    "id": "-MvJNB6i-0k"
+  }
+]

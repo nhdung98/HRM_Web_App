@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Service Rate",
+    "departmentId": "1",
+    "hourlyWage": 20000,
+    "active": true
+  },
+  {
+    "id": "2",
+    "name": "Bar Rate",
+    "departmentId": "2",
+    "hourlyWage": 25000,
+    "active": true
+  },
+  {
+    "id": "3",
+    "name": "Kitchen Rate",
+    "departmentId": "3",
+    "hourlyWage": 30000,
+    "active": true
+  },
+  {
+    "name": "Finance salary",
+    "departmentId": "-MvJNB6i-0k",
+    "hourlyWage": 50000,
+    "active": false,
+    "id": "DHHlHLZyZw0"
+  }
+]
